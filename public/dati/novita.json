@@ -1,29 +1,37 @@
 {
-  "generatoIl": "2026-11-30",
+  "generatoIl": "2026-12-01",
   "voci": [
     {
-      "id": "camera-1660",
-      "titolo": "\"Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario\"",
-      "tipo": "camera",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1660"
+      "id": "gazzetta-26G00243",
+      "titolo": "LEGGE 30 novembre 2026, n.221: Conversione in legge, con modificazioni, del decreto-legge 8 ottobre",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-01",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
     },
     {
-      "id": "camera-1686",
-      "titolo": "\"Ratifica ed esecuzione dell’Accordo quadro di partenariato globale e cooperazione tra l’Unione europea e i suoi Stati membri, da una parte, e il Regno di Thailandia, dall’altra, fatto a Bruxelles il 14 dicembre 2022\"",
-      "tipo": "camera",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1686"
+      "id": "gazzetta-26A06351",
+      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 8 ottobre 2026, n.177: Testo del decreto-legge 8 ottobre 2026 n",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-01",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06351/SG"
     },
     {
-      "id": "camera-1752",
-      "titolo": "\"Conversione in legge del decreto-legge 2 marzo 2024, n. 19, recante ulteriori disposizioni urgenti per l’attuazione del Piano nazionale di ripresa e resilienza (PNRR)\"",
-      "tipo": "camera",
+      "id": "senato-60639",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "tipo": "senato",
       "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1752"
+      "data": "2026-12-01",
+      "url": "https://dati.senato.it/ddl/60639"
+    },
+    {
+      "id": "senato-60638",
+      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-01",
+      "url": "https://dati.senato.it/ddl/60638"
     },
     {
       "id": "senato-60634",
@@ -128,22 +136,6 @@
       "stato": "discussione",
       "data": "2026-11-20",
       "url": "https://dati.senato.it/ddl/60613"
-    },
-    {
-      "id": "senato-60620",
-      "titolo": "Delega al Governo per il riordino della disciplina dei servizi e delle politiche sociali mediante l'adozione del testo unico delle disposizioni in materia di sistema integrato di interventi e servizi sociali",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-20",
-      "url": "https://dati.senato.it/ddl/60620"
-    },
-    {
-      "id": "senato-60621",
-      "titolo": "Disposizioni per il contrasto delle diseguaglianze territoriali nell'assistenza pediatrica e per il sostegno delle famiglie nell'ambito delle politiche demografiche e sociali",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-20",
-      "url": "https://dati.senato.it/ddl/60621"
     }
   ]
 }
