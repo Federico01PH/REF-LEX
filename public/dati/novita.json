@@ -1,21 +1,69 @@
 {
-  "generatoIl": "2026-12-01",
+  "generatoIl": "2026-12-03",
   "voci": [
     {
-      "id": "gazzetta-26G00243",
-      "titolo": "LEGGE 30 novembre 2026, n.221: Conversione in legge, con modificazioni, del decreto-legge 8 ottobre",
+      "id": "gazzetta-26G00236",
+      "titolo": "LEGGE 18 novembre 2026, n.222: Disposizioni per l'istituzione di spazi adibiti all'allattamento e",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-01",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26G00243/SG"
+      "data": "2026-12-02",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/SG"
     },
     {
-      "id": "gazzetta-26A06351",
-      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 8 ottobre 2026, n.177: Testo del decreto-legge 8 ottobre 2026 n",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-01",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/01/26A06351/SG"
+      "id": "camera-1660",
+      "titolo": "\"Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario\"",
+      "tipo": "camera",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1660"
+    },
+    {
+      "id": "camera-1687",
+      "titolo": "\"Ratifica ed esecuzione dell’Accordo quadro di partenariato e cooperazione tra l’Unione europea e i suoi Stati membri, da una parte, e il Governo della Malaysia, dall’altra, fatto a Bruxelles il 14 dicembre 2022\"",
+      "tipo": "camera",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1687"
+    },
+    {
+      "id": "camera-1752",
+      "titolo": "\"Conversione in legge del decreto-legge 2 marzo 2024, n. 19, recante ulteriori disposizioni urgenti per l’attuazione del Piano nazionale di ripresa e resilienza (PNRR)\"",
+      "tipo": "camera",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1752"
+    },
+    {
+      "id": "senato-60648",
+      "titolo": "Modifiche alla legge 12 luglio 2011, n. 112, in materia di indipendenza, pluralismo e compiti dell'Autorità garante per l'infanzia e l'adolescenza",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://dati.senato.it/ddl/60648"
+    },
+    {
+      "id": "senato-60651",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://dati.senato.it/ddl/60651"
+    },
+    {
+      "id": "senato-60649",
+      "titolo": "Istituzione della Tutela democratica nazionale a garanzia delle libertà costituzionali, dell'integrità delle istituzioni e dei processi democratici e della libera formazione del consenso",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://dati.senato.it/ddl/60649"
+    },
+    {
+      "id": "senato-60650",
+      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-02",
+      "url": "https://dati.senato.it/ddl/60650"
     },
     {
       "id": "senato-60639",
@@ -34,108 +82,76 @@
       "url": "https://dati.senato.it/ddl/60638"
     },
     {
+      "id": "senato-60643",
+      "titolo": "Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60643"
+    },
+    {
+      "id": "senato-60642",
+      "titolo": "Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60642"
+    },
+    {
+      "id": "senato-60641",
+      "titolo": "Abrogazione del comma 7 dell'articolo 5 del decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, e disposizioni concernenti il valore nominale dei buoni pasto attribuiti al personale delle amministrazioni pubbliche",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60641"
+    },
+    {
+      "id": "senato-60644",
+      "titolo": "Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l'interoperabilità dei relativi dati",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60644"
+    },
+    {
+      "id": "senato-60647",
+      "titolo": "Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l'interoperabilità dei relativi dati",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60647"
+    },
+    {
+      "id": "senato-60646",
+      "titolo": "Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60646"
+    },
+    {
+      "id": "senato-60640",
+      "titolo": "Disciplina del diritto alla pensione di reversibilità in favore del convivente di fatto superstite",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60640"
+    },
+    {
+      "id": "senato-60645",
+      "titolo": "Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-11-30",
+      "url": "https://dati.senato.it/ddl/60645"
+    },
+    {
       "id": "senato-60634",
       "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
       "tipo": "senato",
       "stato": "discussione",
       "data": "2026-11-26",
       "url": "https://dati.senato.it/ddl/60634"
-    },
-    {
-      "id": "senato-60636",
-      "titolo": "Divieto generale dell'attività venatoria e disposizioni per la tutela delle specie Canis lupus e Ursus arctos",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60636"
-    },
-    {
-      "id": "senato-60632",
-      "titolo": "Disposizioni in materia di trasparenza delle informazioni sull'accessibilità delle strutture ricettive e degli alloggi destinati a locazione turistica presenti sulle piattaforme digitali di prenotazione",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60632"
-    },
-    {
-      "id": "senato-60633",
-      "titolo": "Modifiche al testo unico delle disposizioni legislative in materia di imposta sul valore aggiunto, di cui al decreto legislativo 19 gennaio 2026, n. 10, in materia di costituzione di un gruppo IVA da parte degli enti del Servizio sanitario nazionale e delle società in house da essi interamente partecipate",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60633"
-    },
-    {
-      "id": "senato-60637",
-      "titolo": "Istituzione della Giornata nazionale per la donazione del midollo osseo e delle cellule staminali ematopoietiche",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60637"
-    },
-    {
-      "id": "senato-60635",
-      "titolo": "Disposizioni per la salvaguardia, il recupero e la valorizzazione delle cummerse di Locorotondo e delle analoghe tipologie architettoniche tradizionali della Valle d'Itria",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60635"
-    },
-    {
-      "id": "senato-60631",
-      "titolo": "Conversione in legge del decreto-legge 6 novembre 2026, n. 200, recante misure urgenti per assicurare la continuità delle funzioni dell'Autorità nazionale anticorruzione (ANAC)",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-25",
-      "url": "https://dati.senato.it/ddl/60631"
-    },
-    {
-      "id": "senato-60628",
-      "titolo": "Riconoscimento e tutela della minoranza linguistica ladino-retica della Val di Non o Anaunia",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-25",
-      "url": "https://dati.senato.it/ddl/60628"
-    },
-    {
-      "id": "senato-60630",
-      "titolo": "Disposizioni per il riconoscimento, la salvaguardia e la valorizzazione della Festa delle Fanove di Castellana Grotte quale espressione del patrimonio culturale immateriale nazionale",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-24",
-      "url": "https://dati.senato.it/ddl/60630"
-    },
-    {
-      "id": "senato-60629",
-      "titolo": "Modifica all'articolo 1 della legge 7 ottobre 1969, n. 742, in materia di sospensione feriale dei termini processuali",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-24",
-      "url": "https://dati.senato.it/ddl/60629"
-    },
-    {
-      "id": "senato-60623",
-      "titolo": "Disposizioni per lo sviluppo e il sostegno della filiera corilicola nazionale",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-24",
-      "url": "https://dati.senato.it/ddl/60623"
-    },
-    {
-      "id": "senato-60624",
-      "titolo": "Disposizioni per la perequazione automatica integrale dei trattamenti pensionistici rispetto all'andamento del costo della vita e per il rafforzamento della tutela fiscale dei redditi pensionistici più bassi",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-24",
-      "url": "https://dati.senato.it/ddl/60624"
-    },
-    {
-      "id": "senato-60613",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 8 ottobre 2026, n. 177, recante disposizioni urgenti per il rafforzamento delle istruttorie ambientali, la gestione dei problemi climatici, l'economia circolare e le bonifiche",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-20",
-      "url": "https://dati.senato.it/ddl/60613"
     }
   ]
 }
