@@ -1,37 +1,29 @@
 {
-  "generatoIl": "2026-12-03",
+  "generatoIl": "2026-12-04",
   "voci": [
     {
-      "id": "gazzetta-26G00236",
-      "titolo": "LEGGE 18 novembre 2026, n.222: Disposizioni per l'istituzione di spazi adibiti all'allattamento e",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-02",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/02/26G00236/SG"
-    },
-    {
-      "id": "camera-1660",
-      "titolo": "\"Disposizioni in materia di sicurezza pubblica, di tutela del personale in servizio, nonché di vittime dell'usura e di ordinamento penitenziario\"",
+      "id": "camera-1686",
+      "titolo": "\"Ratifica ed esecuzione dell’Accordo quadro di partenariato globale e cooperazione tra l’Unione europea e i suoi Stati membri, da una parte, e il Regno di Thailandia, dall’altra, fatto a Bruxelles il 14 dicembre 2022\"",
       "tipo": "camera",
       "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1660"
-    },
-    {
-      "id": "camera-1687",
-      "titolo": "\"Ratifica ed esecuzione dell’Accordo quadro di partenariato e cooperazione tra l’Unione europea e i suoi Stati membri, da una parte, e il Governo della Malaysia, dall’altra, fatto a Bruxelles il 14 dicembre 2022\"",
-      "tipo": "camera",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1687"
+      "data": "2026-12-03",
+      "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1686"
     },
     {
       "id": "camera-1752",
       "titolo": "\"Conversione in legge del decreto-legge 2 marzo 2024, n. 19, recante ulteriori disposizioni urgenti per l’attuazione del Piano nazionale di ripresa e resilienza (PNRR)\"",
       "tipo": "camera",
       "stato": "discussione",
-      "data": "2026-12-02",
+      "data": "2026-12-03",
       "url": "https://www.camera.it/leg19/126?leg=19&idDocumento=1752"
+    },
+    {
+      "id": "senato-60653",
+      "titolo": "Disposizioni per l'istituzione della Zona franca doganale di Gioia Tauro e per lo sviluppo del Polo logistico del freddo e del distretto agroalimentare",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-03",
+      "url": "https://dati.senato.it/ddl/60653"
     },
     {
       "id": "senato-60648",
@@ -80,6 +72,14 @@
       "stato": "discussione",
       "data": "2026-12-01",
       "url": "https://dati.senato.it/ddl/60638"
+    },
+    {
+      "id": "senato-60652",
+      "titolo": "Disposizioni per il riconoscimento professionale, l'autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-01",
+      "url": "https://dati.senato.it/ddl/60652"
     },
     {
       "id": "senato-60643",
@@ -136,22 +136,6 @@
       "stato": "discussione",
       "data": "2026-11-30",
       "url": "https://dati.senato.it/ddl/60640"
-    },
-    {
-      "id": "senato-60645",
-      "titolo": "Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60645"
-    },
-    {
-      "id": "senato-60634",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-26",
-      "url": "https://dati.senato.it/ddl/60634"
     }
   ]
 }
