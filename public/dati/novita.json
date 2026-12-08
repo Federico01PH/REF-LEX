@@ -1,6 +1,22 @@
 {
-  "generatoIl": "2026-12-07",
+  "generatoIl": "2026-12-08",
   "voci": [
+    {
+      "id": "gazzetta-26G00245",
+      "titolo": "DECRETO LEGISLATIVO 18 novembre 2026, n.227: Attuazione dell'articolo 2 della direttiva (UE) 2025/516 del",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-07",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/SG"
+    },
+    {
+      "id": "gazzetta-26A06397",
+      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 8 ottobre 2026, n.177: Ripubblicazione del testo del decreto-legge 8 ottobre 2026 n",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-07",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06397/SG"
+    },
     {
       "id": "senato-60653",
       "titolo": "Disposizioni per l'istituzione della Zona franca doganale di Gioia Tauro e per lo sviluppo del Polo logistico del freddo e del distretto agroalimentare",
