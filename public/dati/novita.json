@@ -1,21 +1,21 @@
 {
-  "generatoIl": "2026-12-09",
+  "generatoIl": "2026-12-10",
   "voci": [
     {
-      "id": "gazzetta-26G00245",
-      "titolo": "DECRETO LEGISLATIVO 18 novembre 2026, n.227: Attuazione dell'articolo 2 della direttiva (UE) 2025/516 del",
+      "id": "gazzetta-26A06394",
+      "titolo": "DECRETO LEGISLATIVO 25 novembre 2026, n.216: Ripubblicazione del testo del decreto legislativo 25 novembre 2026,",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-07",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26G00245/SG"
+      "data": "2026-12-10",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/10/26A06394/SG"
     },
     {
-      "id": "gazzetta-26A06397",
-      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 8 ottobre 2026, n.177: Ripubblicazione del testo del decreto-legge 8 ottobre 2026 n",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-07",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/07/26A06397/SG"
+      "id": "senato-60655",
+      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-10",
+      "url": "https://dati.senato.it/ddl/60655"
     },
     {
       "id": "senato-60653",
@@ -128,14 +128,6 @@
       "stato": "discussione",
       "data": "2026-11-30",
       "url": "https://dati.senato.it/ddl/60647"
-    },
-    {
-      "id": "senato-60646",
-      "titolo": "Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60646"
     }
   ]
 }
