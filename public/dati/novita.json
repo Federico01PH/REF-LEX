@@ -1,133 +1,29 @@
 {
-  "generatoIl": "2026-12-10",
+  "generatoIl": "2026-12-15",
   "voci": [
     {
-      "id": "gazzetta-26A06394",
-      "titolo": "DECRETO LEGISLATIVO 25 novembre 2026, n.216: Ripubblicazione del testo del decreto legislativo 25 novembre 2026,",
+      "id": "gazzetta-26G00248",
+      "titolo": "LEGGE 14 dicembre 2026, n.230: Conversione in legge, con modificazioni, del decreto-legge 16 ottobre",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-10",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/10/26A06394/SG"
+      "data": "2026-12-15",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00248/SG"
     },
     {
-      "id": "senato-60655",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 23 ottobre 2026, n. 193, recante disposizioni urgenti e misure di sostegno ai settori dell'autotrasporto, dell'agricoltura e della pesca",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-10",
-      "url": "https://dati.senato.it/ddl/60655"
+      "id": "gazzetta-26A06560",
+      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 16 ottobre 2026, n.185: Testo del decreto-legge 16 ottobre 2026, n",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-15",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26A06560/SG"
     },
     {
-      "id": "senato-60653",
-      "titolo": "Disposizioni per l'istituzione della Zona franca doganale di Gioia Tauro e per lo sviluppo del Polo logistico del freddo e del distretto agroalimentare",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-03",
-      "url": "https://dati.senato.it/ddl/60653"
-    },
-    {
-      "id": "senato-60648",
-      "titolo": "Modifiche alla legge 12 luglio 2011, n. 112, in materia di indipendenza, pluralismo e compiti dell'Autorità garante per l'infanzia e l'adolescenza",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://dati.senato.it/ddl/60648"
-    },
-    {
-      "id": "senato-60651",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 16 ottobre 2026, n. 185, recante misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://dati.senato.it/ddl/60651"
-    },
-    {
-      "id": "senato-60649",
-      "titolo": "Istituzione della Tutela democratica nazionale a garanzia delle libertà costituzionali, dell'integrità delle istituzioni e dei processi democratici e della libera formazione del consenso",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://dati.senato.it/ddl/60649"
-    },
-    {
-      "id": "senato-60650",
-      "titolo": "Istituzione del Registro nazionale degli orfani per crimini domestici",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://dati.senato.it/ddl/60650"
-    },
-    {
-      "id": "senato-60654",
-      "titolo": "Istituzione del responsabile per l'inclusione, l'accessibilità e la non discriminazione presso le imprese",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-02",
-      "url": "https://dati.senato.it/ddl/60654"
-    },
-    {
-      "id": "senato-60639",
-      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-01",
-      "url": "https://dati.senato.it/ddl/60639"
-    },
-    {
-      "id": "senato-60638",
-      "titolo": "Conversione in legge del decreto-legge 30 novembre 2026, n. 220, recante disposizioni urgenti per garantire la continuità di interventi e attività amministrative nel settore delle infrastrutture e dei trasporti nonché in materia di società pubbliche",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-01",
-      "url": "https://dati.senato.it/ddl/60638"
-    },
-    {
-      "id": "senato-60652",
-      "titolo": "Disposizioni per il riconoscimento professionale, l'autonomia funzionale e la tutela giuridica del responsabile della sicurezza delle informazioni e del referente per la cybersicurezza",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-01",
-      "url": "https://dati.senato.it/ddl/60652"
-    },
-    {
-      "id": "senato-60643",
-      "titolo": "Deducibilità dei contributi versati dai lavoratori autonomi per finalità di assistenza sanitaria integrativa",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60643"
-    },
-    {
-      "id": "senato-60642",
-      "titolo": "Disposizioni per la qualificazione giuridica delle matrici organiche destinate alla produzione di biofertilizzanti",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60642"
-    },
-    {
-      "id": "senato-60641",
-      "titolo": "Abrogazione del comma 7 dell'articolo 5 del decreto-legge 6 luglio 2012, n. 95, convertito, con modificazioni, dalla legge 7 agosto 2012, n. 135, e disposizioni concernenti il valore nominale dei buoni pasto attribuiti al personale delle amministrazioni pubbliche",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60641"
-    },
-    {
-      "id": "senato-60644",
-      "titolo": "Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l'interoperabilità dei relativi dati",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60644"
-    },
-    {
-      "id": "senato-60647",
-      "titolo": "Disposizioni per la digitalizzazione e la gestione informativa del patrimonio immobiliare pubblico e per l'interoperabilità dei relativi dati",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-11-30",
-      "url": "https://dati.senato.it/ddl/60647"
+      "id": "gazzetta-26G00251",
+      "titolo": "DECRETO LEGISLATIVO 15 dicembre 2026, n.231: Disciplina in materia di funzioni, compiti e rapporto di impiego del",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-15",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/15/26G00251/SG"
     }
   ]
 }
