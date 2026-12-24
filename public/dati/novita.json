@@ -1,6 +1,14 @@
 {
-  "generatoIl": "2026-12-23",
+  "generatoIl": "2026-12-24",
   "voci": [
+    {
+      "id": "senato-60682",
+      "titolo": "Modifiche alla legge 17 ottobre 1967, n. 977, recante norme di tutela del lavoro dei fanciulli e degli adolescenti, per l'introduzione di tirocini a finalità inclusiva ed educativa per minori in condizioni di vulnerabilità sociale",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-23",
+      "url": "https://dati.senato.it/ddl/60682"
+    },
     {
       "id": "senato-60677",
       "titolo": "Istituzione del Fondo per la ricerca e l'innovazione nel settore olivicolo e della piattaforma blockchain per la tracciabilità della filiera",
@@ -112,14 +120,6 @@
       "stato": "discussione",
       "data": "2026-12-16",
       "url": "https://dati.senato.it/ddl/60665"
-    },
-    {
-      "id": "senato-60667",
-      "titolo": "Valorizzazione del voto di maturità per l'accesso ai corsi universitari",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-16",
-      "url": "https://dati.senato.it/ddl/60667"
     }
   ]
 }
