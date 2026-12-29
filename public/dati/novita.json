@@ -1,6 +1,46 @@
 {
-  "generatoIl": "2026-12-28",
+  "generatoIl": "2026-12-29",
   "voci": [
+    {
+      "id": "gazzetta-26G00258",
+      "titolo": "LEGGE 28 dicembre 2026, n.236: Conversione in legge del decreto-legge 6 novembre 2026, n",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-28",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26G00258/SG"
+    },
+    {
+      "id": "gazzetta-26A06805",
+      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 6 novembre 2026, n.200: Ripubblicazione del testo del decreto-legge 6 novembre 2026, n",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-28",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/28/26A06805/SG"
+    },
+    {
+      "id": "senato-60689",
+      "titolo": "Disposizioni in materia di tutela previdenziale dei testimoni di giustizia",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-28",
+      "url": "https://dati.senato.it/ddl/60689"
+    },
+    {
+      "id": "senato-60691",
+      "titolo": "Istituzione dell'ordine e dell'albo professionale degli informatori scientifici del farmaco",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-28",
+      "url": "https://dati.senato.it/ddl/60691"
+    },
+    {
+      "id": "senato-60690",
+      "titolo": "Disposizioni in materia di destinazione di una quota del gettito dell'imposta di soggiorno al recupero e alla riqualificazione del patrimonio immobiliare comunale, anche per finalità abitative e sociali",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-28",
+      "url": "https://dati.senato.it/ddl/60690"
+    },
     {
       "id": "senato-60682",
       "titolo": "Modifiche alla legge 17 ottobre 1967, n. 977, recante norme di tutela del lavoro dei fanciulli e degli adolescenti, per l'introduzione di tirocini a finalità inclusiva ed educativa per minori in condizioni di vulnerabilità sociale",
@@ -8,6 +48,22 @@
       "stato": "discussione",
       "data": "2026-12-23",
       "url": "https://dati.senato.it/ddl/60682"
+    },
+    {
+      "id": "senato-60687",
+      "titolo": "Proroga del termine per l'esercizio delle deleghe previste dall'articolo 2 della legge 15 luglio 2022, n. 106",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-23",
+      "url": "https://dati.senato.it/ddl/60687"
+    },
+    {
+      "id": "senato-60688",
+      "titolo": "Modifica all'articolo 1 della legge 30 dicembre 2020, n. 178, in materia di applicazione dell'imposta municipale propria nonché della tassa e della tariffa sui rifiuti nei riguardi delle persone fisiche trasferite all'estero",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-23",
+      "url": "https://dati.senato.it/ddl/60688"
     },
     {
       "id": "senato-60677",
@@ -50,6 +106,14 @@
       "url": "https://dati.senato.it/ddl/60681"
     },
     {
+      "id": "senato-60683",
+      "titolo": "Modifiche alla legge 7 agosto 1990, n. 241, al decreto legislativo 14 marzo 2013, n. 33, e altre disposizioni in materia di trasparenza dei procedimenti amministrativi e di tracciabilità dei processi decisionali pubblici",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-22",
+      "url": "https://dati.senato.it/ddl/60683"
+    },
+    {
       "id": "senato-60679",
       "titolo": "Istituzione del Sistema nazionale per l'olio extravergine di oliva di alta qualità e del marchio \"Olio EVO 100 per cento italiano di alta qualità\"",
       "tipo": "senato",
@@ -72,54 +136,6 @@
       "stato": "discussione",
       "data": "2026-12-22",
       "url": "https://dati.senato.it/ddl/60674"
-    },
-    {
-      "id": "senato-60668",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 11 novembre 2026, n. 205, recante piano straordinario per i Campi Flegrei nonché ulteriori disposizioni urgenti di protezione civile",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-17",
-      "url": "https://dati.senato.it/ddl/60668"
-    },
-    {
-      "id": "senato-60671",
-      "titolo": "Istituzione della Direzione investigativa per l'immigrazione e la sicurezza, con funzioni di prevenzione e contrasto dell'immigrazione clandestina e dei reati a essa connessi",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-17",
-      "url": "https://dati.senato.it/ddl/60671"
-    },
-    {
-      "id": "senato-60669",
-      "titolo": "Disposizioni per l'attuazione dell'articolo 33, settimo comma, della Costituzione, per il riconoscimento del diritto alla pratica sportiva quale diritto soggettivo perfetto azionabile erga omnes e per l'istituzione della figura professionale dell'educatore sociale sportivo",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-17",
-      "url": "https://dati.senato.it/ddl/60669"
-    },
-    {
-      "id": "senato-60673",
-      "titolo": "Modifica all'articolo 12 della Costituzione in materia di riconoscimento dell'inno nazionale",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-17",
-      "url": "https://dati.senato.it/ddl/60673"
-    },
-    {
-      "id": "senato-60672",
-      "titolo": "Delega al Governo per il recepimento delle direttive europee e l'attuazione di altri atti dell'Unione europea - Legge di delegazione europea 2026",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-17",
-      "url": "https://dati.senato.it/ddl/60672"
-    },
-    {
-      "id": "senato-60665",
-      "titolo": "Conversione in legge, con modificazioni, del decreto-legge 13 novembre 2026, n. 207, recante disposizioni urgenti per la riduzione del costo dell'energia elettrica e del gas",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-16",
-      "url": "https://dati.senato.it/ddl/60665"
     }
   ]
 }
