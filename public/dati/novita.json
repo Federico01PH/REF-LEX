@@ -1,37 +1,45 @@
 {
-  "generatoIl": "2026-12-30",
+  "generatoIl": "2026-12-31",
   "voci": [
     {
-      "id": "gazzetta-26G00259",
-      "titolo": "LEGGE 28 dicembre 2026, n.238: Conversione in legge, con modificazioni, del decreto-legge 13",
+      "id": "gazzetta-26G00260",
+      "titolo": "LEGGE 28 dicembre 2026, n.240: Istituzione del Registro nazionale degli orfani per crimini",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-29",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00259/SG"
+      "data": "2026-12-30",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/SG"
     },
     {
-      "id": "gazzetta-26G00255",
-      "titolo": "LEGGE 29 dicembre 2026, n.239: Riconoscimento e tutela delle persone che assistono e si prendono",
+      "id": "gazzetta-26G00257",
+      "titolo": "LEGGE 29 dicembre 2026, n.241: Conversione in legge, con modificazioni, del decreto-legge 11",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-29",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26G00255/SG"
+      "data": "2026-12-30",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/SG"
     },
     {
-      "id": "gazzetta-26A06718",
-      "titolo": "DECRETO DEL PRESIDENTE DELLA REPUBBLICA 6 novembre 2026: Nomina del dott",
+      "id": "gazzetta-26G00256",
+      "titolo": "DECRETO LEGISLATIVO 28 dicembre 2026, n.243: Interventi di coordinamento e correttivi di disposizioni emanate in",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-29",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06718/SG"
+      "data": "2026-12-30",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG"
     },
     {
-      "id": "gazzetta-26A06807",
-      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 13 novembre 2026, n.207: Testo del decreto-legge 13 novembre 2026, n",
+      "id": "gazzetta-26A06783",
+      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 11 novembre 2026, n.205: Testo del decreto-legge 11 novembre 2026, n",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-29",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/29/26A06807/SG"
+      "data": "2026-12-30",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06783/SG"
+    },
+    {
+      "id": "gazzetta-26G00262",
+      "titolo": "LEGGE 30 dicembre 2026, n.242: Bilancio di previsione dello Stato per l'anno finanziario 2027 e",
+      "tipo": "gazzetta",
+      "stato": "approvata",
+      "data": "2026-12-30",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/SG"
     },
     {
       "id": "senato-60689",
