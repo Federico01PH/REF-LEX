@@ -1,45 +1,37 @@
 {
-  "generatoIl": "2026-12-31",
+  "generatoIl": "2027-01-01",
   "voci": [
     {
-      "id": "gazzetta-26G00260",
-      "titolo": "LEGGE 28 dicembre 2026, n.240: Istituzione del Registro nazionale degli orfani per crimini",
+      "id": "gazzetta-26G00265",
+      "titolo": "DECRETO-LEGGE 31 dicembre 2026, n.244: Disposizioni urgenti in materia di termini normativi",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-30",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00260/SG"
+      "data": "2026-12-31",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00265/SG"
     },
     {
-      "id": "gazzetta-26G00257",
-      "titolo": "LEGGE 29 dicembre 2026, n.241: Conversione in legge, con modificazioni, del decreto-legge 11",
+      "id": "gazzetta-26G00264",
+      "titolo": "DECRETO-LEGGE 31 dicembre 2026, n.245: Proroga di termini in materia di cessioni di mezzi, materiali ed",
       "tipo": "gazzetta",
       "stato": "approvata",
-      "data": "2026-12-30",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00257/SG"
+      "data": "2026-12-31",
+      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/31/26G00264/SG"
     },
     {
-      "id": "gazzetta-26G00256",
-      "titolo": "DECRETO LEGISLATIVO 28 dicembre 2026, n.243: Interventi di coordinamento e correttivi di disposizioni emanate in",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-30",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00256/SG"
+      "id": "senato-60692",
+      "titolo": "Conversione in legge del decreto-legge 31 dicembre 2026, n. 244, recante disposizioni urgenti in materia di termini normativi",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-31",
+      "url": "https://dati.senato.it/ddl/60692"
     },
     {
-      "id": "gazzetta-26A06783",
-      "titolo": "TESTO COORDINATO DEL DECRETO-LEGGE 11 novembre 2026, n.205: Testo del decreto-legge 11 novembre 2026, n",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-30",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26A06783/SG"
-    },
-    {
-      "id": "gazzetta-26G00262",
-      "titolo": "LEGGE 30 dicembre 2026, n.242: Bilancio di previsione dello Stato per l'anno finanziario 2027 e",
-      "tipo": "gazzetta",
-      "stato": "approvata",
-      "data": "2026-12-30",
-      "url": "https://www.gazzettaufficiale.it/eli/id/2026/12/30/26G00262/SG"
+      "id": "senato-60693",
+      "titolo": "Conversione in legge del decreto-legge 31 dicembre 2026, n. 245, recante proroga di termini in materia di cessioni di mezzi, materiali ed equipaggiamenti nonché misure in materia di assistenza sanitaria agli sfollati dell'Ucraina",
+      "tipo": "senato",
+      "stato": "discussione",
+      "data": "2026-12-31",
+      "url": "https://dati.senato.it/ddl/60693"
     },
     {
       "id": "senato-60689",
@@ -144,22 +136,6 @@
       "stato": "discussione",
       "data": "2026-12-22",
       "url": "https://dati.senato.it/ddl/60679"
-    },
-    {
-      "id": "senato-60675",
-      "titolo": "Istituzione del Centro di cultura dell'olio extravergine di oliva \"Centro OlivoCULTURA\"",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-22",
-      "url": "https://dati.senato.it/ddl/60675"
-    },
-    {
-      "id": "senato-60674",
-      "titolo": "Misure di sostegno alla filiera olivicola-olearia e Piano olivicolo nazionale",
-      "tipo": "senato",
-      "stato": "discussione",
-      "data": "2026-12-22",
-      "url": "https://dati.senato.it/ddl/60674"
     }
   ]
 }
